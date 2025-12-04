@@ -1,0 +1,5 @@
+opencv-python
+numpy
+tensorflow
+yolov4
+deep_sort_realtime
